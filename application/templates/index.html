@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valar Morghulis</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background: #1e293b;
+            padding: 35px;
+            border-radius: 12px;
+        }
+
+        h1 {
+            color: #38bdf8;
+        }
+
+        .details {
+            text-align: left;
+            background: #0f172a;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 25px;
+        }
+
+        .details p {
+            margin: 14px 0;
+        }
+
+        .value {
+            color: #38bdf8;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Valar Morghulis</h1>
+        <p>Cloud Infrastructure & Deployment Demonstration</p>
+
+        <div class="details">
+            <p>Backend Hostname:
+                <span class="value">{{ backend.hostname }}</span>
+            </p>
+
+            <p>Backend Private IP:
+                <span class="value">{{ backend.private_ip }}</span>
+            </p>
+
+            <p>Environment:
+                <span class="value">{{ backend.environment }}</span>
+            </p>
+
+            <p>Application Version:
+                <span class="value">{{ backend.version }}</span>
+            </p>
+
+            <p>Build ID:
+                <span class="value">{{ backend.build }}</span>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
